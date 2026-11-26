@@ -105,7 +105,7 @@ class BetterFeedback extends StatefulWidget {
     super.key,
     required this.child,
     this.feedbackBuilder,
-    this.themeMode,
+    this.themeMode = ThemeMode.light,
     this.theme,
     this.darkTheme,
     this.localizationsDelegates,
