@@ -15,8 +15,12 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  feedback: ^3.0.0
   sentry: ^9.0.0
+
+  feedback:
+    git:
+      url: https://github.com/afedor/feedback.git
+      path: feedback
 
 dev_dependencies:
   flutter_test:
